@@ -8,6 +8,8 @@ from xml.sax.saxutils import escape
 SITE_URL = "https://pmohapat.github.io"
 BLOG_TITLE = "Thoughts"
 AUTHOR_BIO = "Essays on random things"
+ANALYTICS_SCRIPT = '''<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "89f48b7ac8254970855839887740932d"}'></script><!-- End Cloudflare Web Analytics -->'''
+
 # ---------------------
 
 os.makedirs("_site/essays", exist_ok=True)
@@ -43,6 +45,8 @@ for filepath in glob.glob("posts/*.md"):
   <title>{escape(title)} - {escape(BLOG_TITLE)}</title>
   <link rel="stylesheet" href="../style.css">
   <link rel="alternate" type="application/rss+xml" title="{escape(BLOG_TITLE)}" href="../rss.xml">
+  <link rel="alternate" type="application/rss+xml" title="{escape(BLOG_TITLE)}" href="../rss.xml">
+  {ANALYTICS_SCRIPT}
 </head>
 <body>
   <p><a href="../index.html">&larr; {escape(BLOG_TITLE)}</a></p>
@@ -81,6 +85,8 @@ index_html = f"""<!DOCTYPE html>
   <title>{escape(BLOG_TITLE)}</title>
   <link rel="stylesheet" href="style.css">
   <link rel="alternate" type="application/rss+xml" title="{escape(BLOG_TITLE)}" href="rss.xml">
+  <link rel="alternate" type="application/rss+xml" title="{escape(BLOG_TITLE)}" href="../rss.xml">
+  {ANALYTICS_SCRIPT}
 </head>
 <body>
   <h1>{escape(BLOG_TITLE)}</h1>
