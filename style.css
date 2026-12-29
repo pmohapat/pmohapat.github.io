@@ -1,0 +1,68 @@
+body {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #111111;
+  background-color: #ffffff;
+  max-width: 580px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+h1, h2, h3 {
+  font-size: 1.15em;
+  font-weight: bold;
+  margin-top: 1.6em;
+  margin-bottom: 0.6em;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 1.3em;
+}
+
+p {
+  margin-bottom: 1.15em;
+}
+
+a {
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #551a8b;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+.date {
+  color: #555555;
+  font-size: 0.9em;
+}
+
+blockquote {
+  margin: 1em 0;
+  padding-left: 15px;
+  border-left: 2px solid #cccccc;
+  color: #333333;
+}
+
+code, pre {
+  font-family: monospace;
+  background-color: #f4f4f4;
+  padding: 2px 4px;
+}
+
+pre {
+  padding: 10px;
+  overflow-x: auto;
+}
+
