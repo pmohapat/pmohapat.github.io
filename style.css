@@ -66,3 +66,17 @@ pre {
   overflow-x: auto;
 }
 
+.footnote-ref {
+  vertical-align: baseline;
+  font-size: 1em;
+}
+.footnote-ref::before {
+  content: "[";
+}
+.footnote-ref::after {
+  content: "]";
+}
+.footnote {
+  font-size: 0.9em;
+  color: #333333;
+}
