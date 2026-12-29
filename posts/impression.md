@@ -7,7 +7,7 @@ It's surprising to some that impressionism was heavily inflenced by photography.
 
 With an entrepreneural spirit, portrait painters like Manet and Degas shifted focus from strict physical accuracy to capturing psychological aspects like mood and social posture. They exploited the early shortcomings of photography such as its inability to capture moving objects. They also imitated the technology, including smudges from slow camera shutters, sunlight reflection, and motion sequences.
 
-These new approaches were rejected by the conservative art establishment. Unable to display their art in the Paris Salon, the impressionists rented a recently vacated photography studio that belonged to photographer Felix Nadar. Their "Exhibition of the impressionists" ran from april 15 to may 15, 1874. It showcased the "Impression, soleil levant" painting among 165 works across approximately 30 artists [[3]](https://www.impressionism.nl/1st-impressionist-exposition-1874/). Over its entire course, the exhibition drew only 3500 visitors, was a financial flop, and received scathing, mocking reviews from critics. 
+These new approaches were rejected by the conservative art establishment. Unable to display their art in the Paris Salon, the impressionists rented a recently vacated photography studio that belonged to photographer Felix Nadar. Their "Exhibition of the impressionists" ran from april 15 to may 15, 1874. It showcased the "Impression, soleil levant" painting [[1]](https://en.wikipedia.org/wiki/Impression,_Sunrise) among 165 works across approximately 30 artists [[3]](https://www.impressionism.nl/1st-impressionist-exposition-1874/). Over its entire course, the exhibition drew only 3500 visitors, was a financial flop, and received scathing, mocking reviews from critics. 
 
 The art form, however, eventually gained prestige. Notably, the breakthrough 1886 New York exhibition introduced impressionist work to American audiences, who embraced its modernity and aesthetics. The rest, as they say, is history!
 
@@ -17,4 +17,5 @@ I have always been motivated by this quote from Alfred Whitehead: "Civilization 
 
 This is what I hope for AI. It is not to trivialize the fact that AI is orders of magnitude more transformational. It is not to ignore the horrible and scary negative uses of AI, which need urgent attention. It is not to undermine the impact of uncontrolled compute usage and energy-guzzling data centers on society. It is merely to make the point that technology progress is inevitable. Being uncomfortable as a result is a steady-state game. And seeking answers to the question: how are we supposed to react, adapt, adopt the technology to our advantage, and continue to pursue what we love: building better things.
 
-Happy new year 2027!
+Happy new year 2027! Happy building!
+
