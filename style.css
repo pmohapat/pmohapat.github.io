@@ -66,17 +66,36 @@ pre {
   overflow-x: auto;
 }
 
-.footnote-ref {
+sup[id^="fnref"] {
   vertical-align: baseline;
   font-size: 1em;
+  line-height: normal;
 }
+
 .footnote-ref::before {
   content: "[";
 }
+
 .footnote-ref::after {
   content: "]";
 }
+
 .footnote {
+  margin-top: 2.5em;
   font-size: 0.9em;
-  color: #333333;
+  color: #222222;
+}
+
+.footnote hr {
+  border: 0;
+  border-top: 1px solid #cccccc;
+  margin-bottom: 1.2em;
+}
+
+.footnote ol {
+  padding-left: 20px;
+}
+
+.footnote li {
+  margin-bottom: 8px;
 }
