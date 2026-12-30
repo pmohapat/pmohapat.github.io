@@ -8,8 +8,9 @@ from PIL import Image, ImageDraw, ImageFont
 
 # --- CONFIGURATION ---
 SITE_URL = "https://pmohapat.github.io"
-BLOG_TITLE = "Thoughts"
-AUTHOR_BIO = "Essays on random things"
+BLOG_TITLE = "Essays"
+AUTHOR_NAME = "Pradosh Mohapatra"
+AUTHOR_BIO = "Essays on building things"
 ANALYTICS_SCRIPT = '''<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "89f48b7ac8254970855839887740932d"}'></script><!-- End Cloudflare Web Analytics -->'''
 # ---------------------
 
@@ -86,7 +87,7 @@ for filepath in glob.glob("posts/*.md"):
 
     # Generate essay-specific OG image
     og_filename = f"{slug}.png"
-    generate_og_image(title, f"{BLOG_TITLE} · {formatted_date}", f"_site/og/{og_filename}")
+    generate_og_image(title, f"{AUTHOR_NAME} · {formatted_date}", f"_site/og/{og_filename}")
 
     # Generate individual essay HTML
     essay_html = f"""<!DOCTYPE html>
@@ -95,12 +96,29 @@ for filepath in glob.glob("posts/*.md"):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{escape(title)} - {escape(BLOG_TITLE)}</title>
+  <meta name="author" content="{escape(AUTHOR_NAME)}">
   <meta property="og:type" content="article">
   <meta property="og:title" content="{escape(title)}">
   <meta property="og:description" content="{escape(AUTHOR_BIO)}">
   <meta property="og:url" content="{SITE_URL}/essays/{slug}.html">
   <meta property="og:image" content="{SITE_URL}/og/{og_filename}">
+  <meta property="article:author" content="{escape(AUTHOR_NAME)}">
+  <meta property="article:published_time" content="{date_str}T00:00:00Z">
   <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "{escape(title)}",
+    "author": {{
+      "@type": "Person",
+      "name": "{escape(AUTHOR_NAME)}",
+      "url": "{SITE_URL}/"
+    }},
+    "datePublished": "{date_str}T00:00:00Z",
+    "image": "{SITE_URL}/og/{og_filename}"
+  }}
+  </script>
   <link rel="stylesheet" href="../style.css">
   <link rel="alternate" type="application/rss+xml" title="{escape(BLOG_TITLE)}" href="../rss.xml">
   {ANALYTICS_SCRIPT}
@@ -145,6 +163,7 @@ index_html = f"""<!DOCTYPE html>
   <meta property="og:description" content="{escape(AUTHOR_BIO)}">
   <meta property="og:url" content="{SITE_URL}/">
   <meta property="og:image" content="{SITE_URL}/og/home.png">
+  <meta name="author" content="{escape(AUTHOR_NAME)}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="style.css">
   <link rel="alternate" type="application/rss+xml" title="{escape(BLOG_TITLE)}" href="rss.xml">
