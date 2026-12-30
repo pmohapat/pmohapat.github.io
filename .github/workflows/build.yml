@@ -24,9 +24,9 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install Markdown parser and build site
+      - name: Install dependencies and build site
         run: |
-          pip install markdown
+          pip install markdown pillow
           python build.py
 
       - name: Upload Pages artifact
@@ -37,4 +37,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
